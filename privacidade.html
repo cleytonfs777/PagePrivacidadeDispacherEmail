@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade — CBMMG Reset de Senha</title>
+  <meta name="description" content="Política de Privacidade da extensão CBMMG - Reset de Senha (Sistemas PRODEMGE), desenvolvida pela SDTS/CBMMG." />
+  <meta name="theme-color" content="#0b2a4a" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" width="52" height="52" alt="Brasão do CBMMG" />
+        <div class="brand-text">
+          <strong>Reset de Senha</strong>
+          <span>SDTS · CBMMG · PRODEMGE</span>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="privacidade.html" aria-current="page">Privacidade</a>
+        <a class="cta" href="index.html#instalacao">Instalar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Política de Privacidade</h1>
+        <p>
+          Esta política descreve como a extensão
+          <strong>CBMMG - Reset de Senha (Sistemas PRODEMGE)</strong>
+          trata dados pessoais no contexto do uso institucional no SIGPBI.
+        </p>
+        <p class="meta">Última atualização: 27 de novembro de 2026 · Responsável: SDTS / CBMMG</p>
+      </div>
+    </section>
+
+    <section class="prose">
+      <div class="wrap">
+        <article>
+          <div class="callout">
+            <strong>Resumo:</strong> a extensão coleta apenas o número funcional e o e-mail
+            institucional necessários para solicitar o reset de senha, envia esses dados
+            exclusivamente à API oficial do CBMMG e não vende, compartilha com terceiros
+            comerciais nem utiliza os dados para publicidade.
+          </div>
+
+          <h2>1. Quem somos</h2>
+          <p>
+            A extensão é mantida pela <strong>SDTS — Subdiretoria de Tecnologia e Sistemas</strong>
+            do <strong>Corpo de Bombeiros Militar de Minas Gerais (CBMMG)</strong>,
+            para apoio aos usuários dos sistemas PRODEMGE (SIAD, SIAF, SIGP e LOSG).
+          </p>
+
+          <h2>2. Finalidade do tratamento</h2>
+          <p>Os dados são tratados unicamente para:</p>
+          <ul>
+            <li>identificar o usuário na solicitação de reset de senha;</li>
+            <li>enviar a solicitação à API institucional de reset;</li>
+            <li>exibir o retorno da operação na interface do SIGPBI.</li>
+          </ul>
+          <p>Não há finalidade de marketing, perfilamento comercial ou analytics de terceiros.</p>
+
+          <h2>3. Quais dados são utilizados</h2>
+          <h3>3.1 Dados obtidos da sessão / ficha no SIGPBI</h3>
+          <ul>
+            <li><strong>Número funcional</strong> (matrícula), extraído da página/ficha em uso;</li>
+            <li><strong>E-mail funcional</strong>, derivado do número funcional no formato institucional
+              (<em>numero@bombeiros.mg.gov.br</em>).</li>
+          </ul>
+          <h3>3.2 Dados que a extensão não coleta</h3>
+          <ul>
+            <li>senhas;</li>
+            <li>histórico de navegação fora do domínio do SIGPBI;</li>
+            <li>conteúdo de outras abas ou sites;</li>
+            <li>dados de localização, microfone, câmera ou contatos;</li>
+            <li>identificadores para publicidade.</li>
+          </ul>
+
+          <h2>4. Como os dados são obtidos e enviados</h2>
+          <ol>
+            <li>A extensão atua apenas em páginas do domínio
+              <code>sigpbicbmmg.mg.gov.br</code> quando o contexto institucional (ex.: link AADP) está presente.</li>
+            <li>Ao solicitar o reset, o número funcional é reextraído da ficha/sessão (fonte confiável),
+              e o e-mail institucional correspondente é gerado.</li>
+            <li>A solicitação é enviada pelo service worker da extensão para a API oficial
+              <code>https://resetapi.bombeiros.mg.gov.br/</code>.</li>
+          </ol>
+          <p>
+            Os campos exibidos na interface são somente leitura. Valores eventualmente alterados
+            no navegador (por exemplo, via ferramentas de desenvolvedor) não são a fonte do envio:
+            a extensão prioriza os dados obtidos da sessão institucional.
+          </p>
+
+          <h2>5. Armazenamento local</h2>
+          <p>
+            A permissão <code>storage</code> do Chrome pode ser utilizada para preferências ou estado
+            operacional mínimo da extensão. Não há banco de dados local com histórico de senhas
+            nem cópia permanente das solicitações no dispositivo do usuário além do necessário
+            ao funcionamento da extensão.
+          </p>
+
+          <h2>6. Compartilhamento e transferência</h2>
+          <p>
+            Os dados da solicitação são transmitidos <strong>somente</strong> ao serviço institucional
+            de reset de senha do CBMMG. Não há venda de dados, não há compartilhamento com anunciantes
+            e não há integração com redes sociais ou plataformas de analytics de terceiros.
+          </p>
+
+          <h2>7. Segurança</h2>
+          <ul>
+            <li>comunicação com a API em HTTPS;</li>
+            <li>escopo limitado ao domínio do SIGPBI e à API de reset;</li>
+            <li>credenciais de autenticação da API ficam no service worker da extensão,
+              sem exposição na página web;</li>
+            <li>proteções adicionais (validação, rate limit e autorização) devem ser aplicadas no servidor.</li>
+          </ul>
+          <p>
+            Nenhum controle exclusivamente no navegador elimina totalmente o risco de manipulação
+            local. A segurança definitiva depende das validações da API e dos controles institucionais.
+          </p>
+
+          <h2>8. Base legal e contexto institucional</h2>
+          <p>
+            O tratamento ocorre no exercício de atividades administrativas e de suporte de TI
+            do CBMMG, para viabilizar a recuperação de acesso a sistemas oficiais por usuários
+            já cadastrados. O uso é restrito ao ambiente institucional.
+          </p>
+
+          <h2>9. Retenção</h2>
+          <p>
+            A extensão não mantém um arquivo histórico de solicitações no navegador.
+            Eventuais registros no servidor (logs de API, auditoria) seguem as políticas
+            internas de retenção e segurança da informação do CBMMG.
+          </p>
+
+          <h2>10. Direitos do titular</h2>
+          <p>
+            Usuários do CBMMG podem solicitar esclarecimentos sobre o tratamento dos dados
+            desta ferramenta pelos canais oficiais de suporte de TI / SDTS, observado o
+            regime aplicável a dados pessoais em órgãos públicos.
+          </p>
+
+          <h2>11. Permissões da extensão (Chrome)</h2>
+          <ul>
+            <li><strong>storage</strong> — armazenamento local de preferências/estado da extensão;</li>
+            <li><strong>Host permission</strong> em <code>https://resetapi.bombeiros.mg.gov.br/*</code> —
+              envio da solicitação de reset à API oficial;</li>
+            <li><strong>Content scripts</strong> em <code>https://sigpbicbmmg.mg.gov.br/*</code>
+              (e www) — injeção da aba “Reset Senha” e leitura do número funcional na ficha.</li>
+          </ul>
+
+          <h2>12. Crianças e público</h2>
+          <p>
+            A extensão não se destina a menores de idade nem ao público em geral.
+            Destina-se a militares e servidores com acesso autorizado ao SIGPBI.
+          </p>
+
+          <h2>13. Alterações nesta política</h2>
+          <p>
+            Esta página pode ser atualizada para refletir mudanças na extensão, na API ou
+            em requisitos legais/institucionais. A data de “Última atualização” no topo
+            indica a versão vigente.
+          </p>
+
+          <h2>14. Contato</h2>
+          <p>
+            <strong>SDTS — Subdiretoria de Tecnologia e Sistemas · CBMMG</strong><br />
+            Assunto sugerido: “Privacidade — Extensão Reset de Senha PRODEMGE”.<br />
+            Utilize os canais oficiais de suporte de TI do CBMMG.
+          </p>
+
+          <p style="margin-top: 2rem;">
+            <a href="index.html">← Voltar à página inicial</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <strong>SDTS — Subdiretoria de Tecnologia e Sistemas</strong>
+        <small>Corpo de Bombeiros Militar de Minas Gerais · CBMMG</small>
+      </div>
+      <div>
+        <a href="index.html">Página inicial</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

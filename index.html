@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CBMMG — Reset de Senha (Sistemas PRODEMGE)</title>
+  <meta name="description" content="Extensão oficial da SDTS/CBMMG para solicitar reset de senha dos sistemas PRODEMGE (SIAD, SIAF, SIGP e LOSG) diretamente no SIGPBI." />
+  <meta name="theme-color" content="#0b2a4a" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" width="52" height="52" alt="Brasão do CBMMG" />
+        <div class="brand-text">
+          <strong>Reset de Senha</strong>
+          <span>SDTS · CBMMG</span>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a class="cta" href="#instalacao">Instalar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="wrap">
+        <p class="eyebrow">Corpo de Bombeiros Militar de Minas Gerais</p>
+        <h1 id="titulo-hero">Reset de Senha<br />Sistemas do CBMMG</h1>
+        <p>Recupere o acesso aos sistemas institucionais com segurança, direto na ficha do militar no SIGPBI.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#instalacao">Como instalar</a>
+          <a class="btn btn-ghost" href="privacidade.html">Política de Privacidade</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="wrap">
+        <h2>Para quem é</h2>
+        <p class="lead">
+          Ferramenta institucional da <strong>SDTS — Subdiretoria de Tecnologia e Sistemas</strong>
+          para usuários já cadastrados nos sistemas PRODEMGE utilizados pelo CBMMG.
+        </p>
+
+        <div class="systems" aria-label="Sistemas suportados">
+          <span class="sys">SIAD</span>
+          <span class="sys">SIAF</span>
+          <span class="sys">SIGP</span>
+          <span class="sys">LOSG</span>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <h3>Abra a ficha no SIGPBI</h3>
+            <p>Acesse a página do militar que contenha o link <strong>AADP</strong>. A extensão identifica o contexto automaticamente.</p>
+          </article>
+          <article class="step">
+            <h3>Use a aba Reset Senha</h3>
+            <p>Número funcional e e-mail são preenchidos a partir da sessão. Não é necessário digitar dados manualmente.</p>
+          </article>
+          <article class="step">
+            <h3>Solicite o reset</h3>
+            <p>A solicitação é enviada à API institucional. O retorno e as orientações aparecem na própria tela.</p>
+          </article>
+        </div>
+
+        <div class="notice-strip">
+          <strong>Não recebeu o e-mail?</strong>
+          Se após cerca de 1 minuto a confirmação não chegar, tente acessar o sistema com a
+          <strong>senha padrão</strong> — o reset pode já ter sido concluído.
+          Novos usuários devem solicitar cadastro pela <strong>SDAL 2</strong>.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="instalacao" style="padding-top: 0;">
+      <div class="wrap">
+        <h2>Instalação</h2>
+        <p class="lead">
+          A extensão é destinada ao uso interno no domínio do SIGPBI
+          (<code>sigpbicbmmg.mg.gov.br</code>) e comunica-se apenas com a API oficial
+          <code>resetapi.bombeiros.mg.gov.br</code>.
+        </p>
+        <div class="steps">
+          <article class="step">
+            <h3>Chrome Web Store</h3>
+            <p>Instale a extensão publicada pela SDTS/CBMMG na Chrome Web Store (quando disponível na conta institucional).</p>
+          </article>
+          <article class="step">
+            <h3>Permissões mínimas</h3>
+            <p>Atua somente nas páginas do SIGPBI e envia a solicitação à API de reset. Não lê o restante da navegação.</p>
+          </article>
+          <article class="step">
+            <h3>Suporte</h3>
+            <p>Dúvidas de uso ou incidentes: canal da SDTS / suporte de TI do CBMMG.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <strong>SDTS — Subdiretoria de Tecnologia e Sistemas</strong>
+        <small>Corpo de Bombeiros Militar de Minas Gerais · CBMMG</small>
+      </div>
+      <div>
+        <a href="privacidade.html">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
